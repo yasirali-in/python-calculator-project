@@ -1,0 +1,1 @@
+# No external Libraries are required for this project. The application is built using standard Python libraries and does not rely on any third-party packages.
